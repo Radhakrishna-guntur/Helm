@@ -1,2 +1,3 @@
-# Helm
-RK Helm charts demos for learning purpose
+# HELM
+
+Helm is a Kubernetes Package and Depmloyment manager.
